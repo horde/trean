@@ -1,4 +1,36 @@
 ---
+2.0.3-RC2:
+  api: 2.0.3-RC2
+  state:
+    release: RC
+    api: RC
+  date: 2026-12-04
+  license:
+    identifier: BSD-2-Clause
+    uri: https://spdx.org/licenses/BSD-2-Clause.html
+  notes: |-
+    Refactor: Use TreanConfig issue #7
+    refactor(config): Add an app specific ConfigState class and factory
+2.0.3-RC1:
+  api: 2.0.3-RC1
+  state:
+    release: RC
+    api: RC
+  date: 2026-05-25
+  license:
+    identifier: BSD-2-Clause
+    uri: https://spdx.org/licenses/BSD-2-Clause.html
+  notes: |-
+    docs: add Lucide Icons license notice
+    feat(icons): replace 20x20 icon with 48x48 lucide bookmark
+    chore: Update workflow dependency
+    refactor(injector): Widen type hints from Horde_Injector to Horde_Injector|Injector
+    Merge pull request #5 from horde/refactor/modern-controller-migration
+    refactor(strftime): Migrate to native usage of IntlDateFormatter and DateTime
+    chore: Remove app/ dir from autoloader definitions
+    refactor: Explicitly declare the default stack as a prestep to removing fallback logic
+    chore: Remove app/ dir from autoloader definitions
+    refactor: Explicitly declare the default stack as a prestep to removing fallback logic
 2.0.3-beta1:
   api: 2.0.3-beta1
   state:
@@ -22,26 +54,6 @@
     docs: Clarify where to put local overrides
     chore: Add keywords to hordeyml
     chore: Use modern domhtml internally
-2.0.3-RC1:
-  api: 2.0.3-RC1
-  state:
-    release: RC
-    api: RC
-  date: 2026-05-25
-  license:
-    identifier: BSD-2-Clause
-    uri: https://spdx.org/licenses/BSD-2-Clause.html
-  notes: |-
-    docs: add Lucide Icons license notice
-    feat(icons): replace 20x20 icon with 48x48 lucide bookmark
-    chore: Update workflow dependency
-    refactor(injector): Widen type hints from Horde_Injector to Horde_Injector|Injector
-    Merge pull request #5 from horde/refactor/modern-controller-migration
-    refactor(strftime): Migrate to native usage of IntlDateFormatter and DateTime
-    chore: Remove app/ dir from autoloader definitions
-    refactor: Explicitly declare the default stack as a prestep to removing fallback logic
-    chore: Remove app/ dir from autoloader definitions
-    refactor: Explicitly declare the default stack as a prestep to removing fallback logic
 2.0.2:
   api: 2.0.0
   state:
@@ -91,7 +103,6 @@
     uri: http://www.horde.org/licenses/bsd
   notes: |+
     [mjr] SECURITY: Fix Directory Traversal Vulnerability (Reported By: Andrea Cardaci working with Trend Micro Zero Day Initiative).
-    
 1.1.9:
   api: 1.1.0
   state:
@@ -199,20 +210,6 @@
     uri: http://www.horde.org/licenses/bsd
   notes: |
     [mjr] Fix fatal error due to botched merge.
-1.1.0-RC1:
-  api: 1.1.0
-  state:
-    release: beta
-    api: stable
-  date: ~
-  license:
-    identifier: BSD-2-Clause
-    uri: http://www.horde.org/licenses/bsd
-  notes: |
-    Original version string was 1.1.0RC1
-    [jan] Add Hungarian translation (Andras Galos <galosa@netinform.hu>).
-    [jan] Add Danish translation (Erling Preben Hansen <erling@eph.dk>).
-    [mjr] Add support for importing bookmarks from Mozilla's JSON format.
 1.1.0:
   api: 1.1.0
   state:
@@ -224,6 +221,20 @@
     uri: http://www.horde.org/licenses/bsd
   notes: |
     [mjr] Fix creating tags from folder names when importing bookmarks.
+1.1.0-RC1:
+  api: 1.1.0
+  state:
+    release: beta
+    api: stable
+  date: null
+  license:
+    identifier: BSD-2-Clause
+    uri: http://www.horde.org/licenses/bsd
+  notes: |
+    Original version string was 1.1.0RC1
+    [jan] Add Hungarian translation (Andras Galos <galosa@netinform.hu>).
+    [jan] Add Danish translation (Erling Preben Hansen <erling@eph.dk>).
+    [mjr] Add support for importing bookmarks from Mozilla's JSON format.
 1.0.3:
   api: 1.0.0
   state:
@@ -258,6 +269,31 @@
     uri: http://www.horde.org/licenses/bsd
   notes: |
     [jan] Make Horde_Queue a mandatory dependency.
+1.0.0:
+  api: 1.0.0
+  state:
+    release: stable
+    api: stable
+  date: 2013-02-12
+  license:
+    identifier: BSD-2-Clause
+    uri: http://www.horde.org/licenses/bsd
+  notes: |
+    First stable release for Horde 5.
+1.0.0-RC1:
+  api: 1.0.0
+  state:
+    release: beta
+    api: beta
+  date: 2013-01-10
+  license:
+    identifier: BSD-2-Clause
+    uri: http://www.horde.org/licenses/bsd
+  notes: |
+    Original version string was 1.0.0RC1
+    [cjh] Strip utm_ parameters from incoming bookmarks, and provide a script to strip them from already-saved bookmarks (Request #10751).
+    [cjh] Implement listTagInfo and searchTags API calls for Trean (Bug #11816).
+    [cjh] Fix fetching, saving, and display of favicons.
 1.0.0-beta2:
   api: 1.0.0
   state:
@@ -346,28 +382,3 @@
     [mac] Add Edit and Delete options.
     [jan] Add Swedish translation (Andreas Dahlén <andreas@dahlen.ws>).
     [mac] Initial Trean Version.
-1.0.0-RC1:
-  api: 1.0.0
-  state:
-    release: beta
-    api: beta
-  date: 2013-01-10
-  license:
-    identifier: BSD-2-Clause
-    uri: http://www.horde.org/licenses/bsd
-  notes: |
-    Original version string was 1.0.0RC1
-    [cjh] Strip utm_ parameters from incoming bookmarks, and provide a script to strip them from already-saved bookmarks (Request #10751).
-    [cjh] Implement listTagInfo and searchTags API calls for Trean (Bug #11816).
-    [cjh] Fix fetching, saving, and display of favicons.
-1.0.0:
-  api: 1.0.0
-  state:
-    release: stable
-    api: stable
-  date: 2013-02-12
-  license:
-    identifier: BSD-2-Clause
-    uri: http://www.horde.org/licenses/bsd
-  notes: |
-    First stable release for Horde 5.
