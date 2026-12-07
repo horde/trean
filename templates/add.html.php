@@ -46,7 +46,7 @@ echo Horde::img('loading.gif', _("Loading...")) ?></span>
   </td>
   <td>
   <a id="loadTags"><?php echo _("See previously used tags")?></a>
-  <div id="treanTopTagsWrapper" style="display:none;">
+  <div id="treanTopTagsWrapper" hidden>
     <label for="treanBookmarkTopTags"><strong><?php echo _("Previously used tags") ?></strong>:</label><br />
     <div class="treanTopTags" id="treanBookmarkTopTags"></div>
   </div>
