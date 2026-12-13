@@ -62,6 +62,9 @@ dependencies:
     composer:
       horde/browser: ^3
       horde/cache: ^3
+  dev:
+    composer:
+      horde/routes: ^3
 autoload:
   classmap:
     - lib/
