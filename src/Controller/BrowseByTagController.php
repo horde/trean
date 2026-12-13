@@ -46,18 +46,18 @@ class BrowseByTagController implements RequestHandlerInterface
         private readonly Trean_Tagger $tagger,
         private readonly Horde_Notification_Handler $notification,
         private readonly Horde_PageOutput $pageOutput,
+        private readonly TreanConfig $config,
     ) {}
 
     public function handle(ServerRequestInterface $request): ResponseInterface
     {
-        $config = $injector->get('TreanConfig');
         $route = $request->getAttribute('route', []);
         $tag = urldecode($route['tag'] ?? '');
 
         $tagBrowser = new Trean_TagBrowser($this->tagger, $tag);
         $view = new Trean_View_BookmarkList(null, $tagBrowser);
 
-        if ($config->get('content_index.enabled')) {
+        if ($this->config->get('content_index.enabled')) {
             $topbar = $GLOBALS['injector']->getInstance(Horde_View_Topbar::class);
             $topbar->search = true;
             $topbar->searchAction = Horde::url('search.php');
