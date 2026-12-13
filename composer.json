@@ -47,7 +47,9 @@
         "ext-gettext": "*",
         "ext-json": "*"
     },
-    "require-dev": {},
+    "require-dev": {
+        "horde/routes": "^3 || dev-FRAMEWORK_6_0"
+    },
     "suggest": {
         "horde/browser": "^3 || dev-FRAMEWORK_6_0",
         "horde/cache": "^3 || dev-FRAMEWORK_6_0"
