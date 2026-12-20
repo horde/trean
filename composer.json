@@ -25,34 +25,34 @@
         "bookmarks",
         "links"
     ],
-    "time": "2026-05-25",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
-        "horde/horde-installer-plugin": "dev-FRAMEWORK_6_0 || ^3 || ^2",
+        "horde/horde-installer-plugin": "^3 || ^2",
         "php": "^8.1",
-        "horde/horde": "^6 || dev-FRAMEWORK_6_0",
-        "horde/content": "^3 || dev-FRAMEWORK_6_0",
-        "horde/autoloader": "^3 || dev-FRAMEWORK_6_0",
-        "horde/core": "^3 || dev-FRAMEWORK_6_0",
-        "horde/date": "^3 || dev-FRAMEWORK_6_0",
-        "horde/db": "^3 || dev-FRAMEWORK_6_0",
-        "horde/exception": "^3 || dev-FRAMEWORK_6_0",
-        "horde/form": "^3 || dev-FRAMEWORK_6_0",
-        "horde/notification": "^3 || dev-FRAMEWORK_6_0",
-        "horde/perms": "^3 || dev-FRAMEWORK_6_0",
-        "horde/queue": "^2 || dev-FRAMEWORK_6_0",
-        "horde/util": "^3 || dev-FRAMEWORK_6_0",
-        "horde/vfs": "^3 || dev-FRAMEWORK_6_0",
-        "horde/view": "^3 || dev-FRAMEWORK_6_0",
+        "horde/horde": "^6",
+        "horde/content": "^3",
+        "horde/autoloader": "^3",
+        "horde/core": "^3",
+        "horde/date": "^3",
+        "horde/db": "^3",
+        "horde/exception": "^3",
+        "horde/form": "^3",
+        "horde/notification": "^3",
+        "horde/perms": "^3",
+        "horde/queue": "^2",
+        "horde/util": "^3",
+        "horde/vfs": "^3",
+        "horde/view": "^3",
         "ext-gettext": "*",
         "ext-json": "*"
     },
     "require-dev": {
-        "horde/routes": "^3 || dev-FRAMEWORK_6_0"
+        "horde/routes": "^3"
     },
     "suggest": {
-        "horde/browser": "^3 || dev-FRAMEWORK_6_0",
-        "horde/cache": "^3 || dev-FRAMEWORK_6_0"
+        "horde/browser": "^3",
+        "horde/cache": "^3"
     },
     "autoload": {
         "classmap": [
@@ -62,7 +62,11 @@
             "Horde\\Trean\\": "src/"
         }
     },
-    "autoload-dev": {},
+    "autoload-dev": {
+        "psr-4": {
+            "Horde\\Trean\\Test\\": "test/"
+        }
+    },
     "bin": [
         "bin/trean-backfill-crawler",
         "bin/trean-backfill-favicons",
@@ -76,7 +80,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "2.x-dev"
+            "dev-FRAMEWORK_6_1": "2.x-dev"
         }
     }
 }
